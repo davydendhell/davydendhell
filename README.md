@@ -1,16 +1,49 @@
-## Hi there 👋
+# Davyd Endhell
 
-<!--
-**davydendhell/davydendhell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Estudante de Tecnologia da Informação · Desenvolvedor Kotlin em formação**
+📍 Recife, PE — Brasil
 
-Here are some ideas to get you started:
+Estou construindo minha base em desenvolvimento de software com foco em **Kotlin** e no ecossistema **Android/JVM**. Gosto de projetos que resolvem problemas reais — saneamento, educação e ferramentas para estudantes — e uso cada um deles para praticar arquitetura, código limpo e boas práticas de Git.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Foco atual
+
+- **Linguagem:** Kotlin (fundamentos, orientação a objetos, corrotinas)
+- **Mobile:** Android com Jetpack Compose
+- **Backend:** APIs com Ktor (em estudo)
+- **Ferramentas:** Git, GitHub, Gradle, IntelliJ IDEA
+- **Também trabalho com:** HTML, CSS, JavaScript
+
+---
+
+## 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [Aplicativo Sanea](#) | Aplicativo mobile para conscientização e apoio em questões de saneamento básico, com foco em famílias e comunidades de Recife. | Kotlin · Android |
+| [LOVELACE](#) | Web app educacional de astronomia e robótica para preparação ao ENEM, com abordagem acessível e responsiva. | HTML · CSS · JavaScript |
+| [UNIFLIX](#) | Interface de streaming desenvolvida como projeto acadêmico de frontend. | HTML · CSS |
+
+> Substitua os `#` pelos links reais dos repositórios e ajuste a stack conforme o que você realmente usou em cada um.
+
+---
+
+## 📚 Em aprendizado
+
+- Corrotinas e Flow em Kotlin
+- Testes unitários com JUnit
+- Boas práticas de arquitetura (MVVM)
+- Consumo de APIs REST
+
+---
+
+## 📫 Contato
+
+- **E-mail:** seu@email.com
+- **LinkedIn:** [linkedin.com/in/seu-usuario](https://linkedin.com/in/seu-usuario)
+- **GitHub:** [github.com/davydendhell](https://github.com/davydendhell)
+
+---
+
+*Sempre aberto a feedback, colaboração em projetos e oportunidades de aprendizado.*
